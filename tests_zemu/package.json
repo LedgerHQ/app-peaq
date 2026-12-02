@@ -25,7 +25,7 @@
   },
   "dependencies": {
     "@zondax/ledger-peaq": "^1.0.0",
-    "@zondax/zemu": "^0.67.4"
+    "@zondax/zemu": "^0.69.0"
   },
   "devDependencies": {
     "@types/elliptic": "^6.4.18",
